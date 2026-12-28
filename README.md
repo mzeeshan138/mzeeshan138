@@ -10,6 +10,9 @@
 <a href="https://zeeshan-portfolio-iota-one.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit_Now-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="https://github.com/mzeeshan138?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
 <a href="https://github.com/mzeeshan138?tab=followers"><img src="https://img.shields.io/github/followers/mzeeshan138?label=Followers&style=for-the-badge&logo=github&color=0A66C2" alt="GitHub followers"></a>
+<a href="https://www.linkedin.com/in/mzeeshan138/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://leetcode.com/u/mzeeshan138/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
+<a href="https://www.fiverr.com/mzeeshan138"><img src="https://img.shields.io/badge/Fiverr-Hire_Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"></a>
 <a href="mailto:muhammadzeeshan786138@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <img src="https://komarev.com/ghpvc/?username=mzeeshan138&style=for-the-badge&color=38bdf8&label=PROFILE+VIEWS" alt="Profile views">
 
@@ -212,6 +215,10 @@ Nov 2022 - Aug 2026 | CGPA: **3.65/4.0**
 
 <a href="https://zeeshan-portfolio-iota-one.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=google-chrome&logoColor=38BDF8" alt="Portfolio"></a>
 <a href="https://github.com/mzeeshan138"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/mzeeshan138/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://leetcode.com/u/mzeeshan138/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
+<a href="https://www.fiverr.com/mzeeshan138"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"></a>
+<a href="mailto:muhammadzeeshan786138@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 </div>
 
