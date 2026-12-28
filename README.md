@@ -7,7 +7,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=React+%7C+Next.js+%7C+Node.js+%7C+Ruby+on+Rails+%7C+.NET;MERN+%7C+REST+APIs+%7C+Databases+%7C+Cloud+Deployment;Building+secure%2C+scalable%2C+real-world+applications;Always+learning.+Always+shipping.)](https://github.com/mzeeshan138)
 
-<a href="https://zeeshan-portfolio-zeta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit_Now-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://zeeshan-portfolio-iota-one.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit_Now-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="https://github.com/mzeeshan138?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
 <a href="https://github.com/mzeeshan138?tab=followers"><img src="https://img.shields.io/github/followers/mzeeshan138?label=Followers&style=for-the-badge&logo=github&color=0A66C2" alt="GitHub followers"></a>
 <a href="mailto:muhammadzeeshan786138@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -40,14 +40,22 @@ My experience includes **JWT authentication, RESTful APIs, database management, 
 
 ## 🚀 Featured Projects
 
+### Featured Project: Orbinza
+
+**Orbinza** is a growing collection of browser-based tools for image and PDF tasks. It requires no account and currently supports image conversion plus PDF merge, split, annotation, and text watermark tools. Image conversions run in the browser, so images are not uploaded to Orbinza’s conversion server. Additional image, developer, text, and file tools are planned.
+
+`Next.js` `TypeScript` `Tailwind CSS`
+
+[![Visit Orbinza](https://img.shields.io/badge/Visit_Orbinza-Live_Site-38BDF8?style=for-the-badge&logo=vercel&logoColor=white)](https://orbinza-psi.vercel.app/)
+
 | Project | What it does | Stack | Links |
 | :--- | :--- | :--- | :---: |
+| **Orbinza** | Browser-based image and PDF tools, including conversion, merge, split, annotation and text watermarking | `Next.js` `TypeScript` `Tailwind CSS` | [Live](https://orbinza-psi.vercel.app/) |
 | **Smart Doctor Appointment System** | AI-assisted healthcare platform with doctor scheduling, Stripe payments and real-time communication | `MERN` `Gemini AI` `Socket.IO` `JWT` | [Repository](https://github.com/mzeeshan138/FYP-Smart-Doctor-Appointment-System-With-AI-Assistance-And-Real-Time-Communication) |
-| **Shop It Now** | Production-ready ecommerce platform with role-based administration and secure checkout | `MERN` `Stripe` `JWT` | [Repository](https://github.com/mzeeshan138/shop-it-now) |
+| **Shop It Now** | Production-ready ecommerce platform with role-based administration and secure checkout | `MERN` `Stripe` `JWT` | [Live](https://shop-it-now-erzf.onrender.com/) |
 | **BlogHub** | Blogging system with authentication, post management, filtering, pagination and admin authorization | `Ruby on Rails` `SQLite` `Devise` `Pundit` | [Repository](https://github.com/mzeeshan138/BlogHub) |
-| **Zeeshan Portfolio** | Interactive personal portfolio with projects, skills and experience | `JavaScript` `HTML` `CSS` | [Repository](https://github.com/mzeeshan138/zeeshan-portfolio) · [Live](https://zeeshan-portfolio-zeta.vercel.app) |
-| **Calorie Flow** | Calorie and workout tracking with progress insights | `JavaScript` `HTML` `CSS` | [Repository](https://github.com/mzeeshan138/calorie-flow-app) |
-| **Hospital Management System** | Healthcare administration and management workflows | `JavaScript` | [Repository](https://github.com/mzeeshan138/Hospital-Management-System) |
+| **Zeeshan Portfolio** | Interactive personal portfolio with projects, skills and experience | `React` `Tailwind CSS` `Vite` | [Live](https://zeeshan-portfolio-iota-one.vercel.app/) |
+| **Hospital Management System** | Healthcare administration and management workflows | `React` `Tailwind CSS` `charts js` | Private-Repository |
 
 ### Project Highlights
 
@@ -68,9 +76,7 @@ My experience includes **JWT authentication, RESTful APIs, database management, 
 | [My Node JS All Tools](https://github.com/mzeeshan138/My-Node-JS-All-Tools) | Utility and database-oriented Node.js tools |
 | [Login Register App](https://github.com/mzeeshan138/login-register-app) | Authentication and account workflows |
 | [TMA Project](https://github.com/mzeeshan138/TMA-Project) | Python project and application experiments |
-| [Old Portfolio](https://github.com/mzeeshan138/Old-Portfolio-HTML-CSS-JS) | Responsive HTML, CSS and JavaScript portfolio |
-| [Ecommerce Internship Design](https://github.com/mzeeshan138/ecommerce-frontend-design-DHCP-Internship) | Ecommerce interface design |
-| [Website Designs Collection](https://github.com/mzeeshan138/HTML-CSS-Bootstrap-Website-Designs-Collection-Main) | Bootstrap, HTML and CSS design collection |
+
 
 </details>
 
@@ -198,13 +204,13 @@ Nov 2022 - Aug 2026 | CGPA: **3.65/4.0**
 - 🌱 Deepening skills in Rails, MERN, .NET and system design
 - 🧩 Solving algorithm problems and sharpening JavaScript fundamentals
 - 🤝 Open to meaningful collaboration and challenging engineering problems
-- 💼 [Explore my work experience and projects](https://zeeshan-portfolio-zeta.vercel.app)
+- 💼 [Explore my work experience and projects](https://zeeshan-portfolio-iota-one.vercel.app/)
 
 ## 🤝 Let's Connect
 
 <div align="center">
 
-<a href="https://zeeshan-portfolio-zeta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=google-chrome&logoColor=38BDF8" alt="Portfolio"></a>
+<a href="https://zeeshan-portfolio-iota-one.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=google-chrome&logoColor=38BDF8" alt="Portfolio"></a>
 <a href="https://github.com/mzeeshan138"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 </div>
